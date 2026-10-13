@@ -1,0 +1,6 @@
+user1name=input("Enter your name:")
+user2name=input("Enter your name:")
+print(user1name)
+print(user2name)
+print(user1name)
+print(user2name)

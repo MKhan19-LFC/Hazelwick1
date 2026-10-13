@@ -1,0 +1,5 @@
+phyattribute=input("Enter a physical attribute:")
+weirdtex=input("Enter a weird texture:")
+strangenoise=input("Enter a strange noise:")
+madeupcrea=input("Enter a made up creature name:")
+print("Behold!","The", weirdtex +"", phyattribute,"ed",madeupcrea ,"makes a terrifying",strangenoise,"as it shuffles closer")
